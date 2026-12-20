@@ -1,0 +1,7 @@
+Chest Mover 1.0.0 (Core Keeper 1.3.1)
+- First release: move everything from one chest to another without emptying it by hand.
+- Press J near the chest the items leave (orange outline and arrow), then near the chest they go to. The items move right away, and the chest that received them lights up green for a moment.
+- No mouse needed: J picks the chest under the cursor or, if there is none, the closest chest to your character. A white arrow shows which chest J will pick as the destination. Backspace clears the marks.
+- Nothing falls on the floor: what does not fit stays in the first chest, with a message. Each item goes to the same slot of the new chest when it is free.
+- Solo or hosting: the chests can be far from each other (tested at 86 tiles). As a guest in someone else's world, both chests must be within about 20 tiles.
+- In-game options menu (Options > Interface > Chest Mover).

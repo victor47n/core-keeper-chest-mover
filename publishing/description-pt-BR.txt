@@ -1,0 +1,42 @@
+Passe tudo de um baú para outro de uma vez. Marque o baú de onde os itens saem, marque o baú para onde vão, e os itens passam. Serve para mudar um baú de lugar ou reorganizar a base, sem esvaziar nada na mão.
+
+[h2]O que o mod faz[/h2]
+[list]
+[*][b]Duas marcas, uma passada:[/b] aperte J perto do baú que vai ser esvaziado (contorno e seta laranja) e depois perto do baú que vai receber. Os itens passam na hora, e o baú que recebeu acende em verde por um instante.
+[*][b]Não precisa do mouse:[/b] o J pega o baú sob o cursor ou, se não houver, o baú mais perto do personagem. Depois da primeira marca, uma seta branca mostra qual baú o J vai pegar como destino.
+[*][b]Nada cai no chão:[/b] o que não couber fica no primeiro baú, com aviso na tela.
+[*][b]Mesmo espaço:[/b] cada item vai para o mesmo espaço do baú novo quando ele está livre (opção).
+[*][b]Longo alcance em solo ou hospedando:[/b] os baús não precisam estar perto um do outro. Testado a 86 blocos. Mais longe o jogo deixa de manter o baú carregado (entre 86 e 110 blocos no meu teste), e o mod avisa.
+[*][b]Como convidado no mundo de outra pessoa:[/b] os dois baús precisam estar a uns 20 blocos de você (a área que o jogo manda para o seu computador). Convidado que não pode mexer em itens nesse mundo também não pode usar o mod.
+[*]Backspace, ou J no baú marcado, desfaz a marcação.
+[*]Menu de opções no jogo: [i]Opções > Interface > Chest Mover[/i].
+[/list]
+
+[h2]Como usar[/h2]
+[list]
+[*]Chegue perto do baú que vai ser esvaziado e aperte J. Ele ganha contorno e seta laranja.
+[*]Chegue perto do baú que vai receber os itens e aperte J de novo.
+[*]Os itens passam. Uma mensagem diz quantas pilhas passaram.
+[/list]
+
+[h2]Quem precisa instalar[/h2]
+Só quem marca os baús. O mod manda os mesmos pedidos que a janela do baú manda quando você arrasta um item, então funciona em qualquer mundo, com ou sem o mod no host. Quem joga solo ou hospeda tem o modo de longo alcance.
+
+[h2]Configuração[/h2]
+A maioria das opções fica no jogo, em [i]Opções > Interface > Chest Mover[/i]. Depois da primeira abertura, cada opção também tem um arquivo em [i]mods/ChestMover/[/i] na pasta de saves do Core Keeper, com nome [i]cfg-<opção>.json[/i]. Edite o campo [i]"value"[/i]; a mudança vale em poucos segundos.
+[list]
+[*][b]Tecla de marcar baú[/b] ([i]markKey[/i], padrão J, None = desligada).
+[*][b]Tecla de desmarcar[/b] ([i]cancelKey[/i], padrão Backspace, None = desligada).
+[*][b]Manter os itens no mesmo lugar[/b] ([i]keepSlots[/i], padrão ligada).
+[*][b]Longo alcance (servidor local)[/b] ([i]hostMode[/i], padrão ligada): passa os itens no servidor do próprio jogo quando ele roda no seu computador (solo ou hospedando). Desligada = sempre o modo de uns 20 blocos.
+[*][b]Registro para depuração[/b] ([i]debugLogging[/i], padrão desligada): escreve no Player.log o que o mod faz e quanto ele gasta por frame.
+[/list]
+
+[h2]Compatibilidade[/h2]
+[list]
+[*]Não usa Harmony: não conflita com outros mods.
+[*]Depois de uma atualização do jogo, confira se o mod lista a versão nova antes de relatar problemas.
+[/list]
+
+[h2]Código-fonte[/h2]
+[url=https://github.com/victor47n/core-keeper-chest-mover]github.com/victor47n/core-keeper-chest-mover[/url] (MIT)

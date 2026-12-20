@@ -1,0 +1,30 @@
+{
+    "guid": "b7e41c2d9a6f4f0e8c35d1a29e7f6b54",
+    "name": "ChestMover",
+    "version": "1.0.0",
+    "displayName": "Chest Mover",
+    "skipSafetyChecks": false,
+    "disableScripts": false,
+    "accessesExtraAssemblies": true,
+    "disableHarmonyPatching": true,
+    "requiredOn": 0,
+    "files": [
+        {
+            "path": "Scripts/ModOptionsMenu.cs",
+            "guid": "553801dfa2fc4984812f13b8f4c1a04c"
+        },
+        {
+            "path": "Scripts/ChestMoverHost.cs",
+            "guid": "9a3f6c1e5b2d4e7f8c0a1d3b5e7f9a24"
+        },
+        {
+            "path": "Scripts/ChestMoverPerf.cs",
+            "guid": "2c7e9b4a6d1f4a83b5e0c9d7f3a18e56"
+        },
+        {
+            "path": "Scripts/ChestMoverMod.cs",
+            "guid": "4c0d8e7a1f2b4a6d9e3c5b7a8f1d2e60"
+        }
+    ],
+    "dependencies": []
+}

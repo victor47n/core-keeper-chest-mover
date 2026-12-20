@@ -1,0 +1,7 @@
+Chest Mover 1.0.0 (Core Keeper 1.3.1)
+- Primeira versão: passa tudo de um baú para outro sem esvaziar à mão.
+- Aperte J perto do baú que vai ser esvaziado (contorno e seta laranja) e depois perto do baú que vai receber os itens. Os itens passam na hora, e o baú que recebeu acende em verde por um instante.
+- Não precisa do mouse: o J pega o baú sob o cursor ou, se não houver, o baú mais perto do personagem. Uma seta branca mostra qual baú o J vai pegar como destino. Backspace desfaz a marcação.
+- Nada cai no chão: o que não couber fica no primeiro baú, com aviso. Cada item vai para o mesmo espaço do baú novo quando ele está livre.
+- Em solo ou hospedando: os baús podem estar longe um do outro (testado a 86 blocos). Como convidado no mundo de outra pessoa, os dois baús precisam estar a uns 20 blocos.
+- Menu de opções no jogo (Opções > Interface > Chest Mover).
