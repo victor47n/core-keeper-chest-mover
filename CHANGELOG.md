@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 - 2026-12-20 (Core Keeper 1.3.1)
+- Fix: pedestals, mannequins, aquariums and display tables are no longer picked as a chest. Before, a pedestal next to a chest could be marked, took one item and the rest stayed behind.
+
 ## 1.0.0 - 2026-12-19 (Core Keeper 1.3.1)
 - First release. Move everything from one chest to another without emptying it by hand. No Harmony.
 - Press `J` near the chest the items leave (orange outline and arrow), then near the chest they go to. The items move right away, and the chest that received them lights up green for 0.5 s.

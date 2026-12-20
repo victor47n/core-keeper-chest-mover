@@ -3,7 +3,7 @@
 Mod de script para Core Keeper **1.3.1**: passa tudo de um baú para outro sem esvaziar à mão. Serve para mudar
 baú de lugar ou reorganizar a base: marque o baú que sai, marque o baú que entra, e os itens passam.
 
-Versão 1.0.0. Steam Workshop (só amigos, por enquanto): https://steamcommunity.com/sharedfiles/filedetails/?id=3859324156
+Versão 1.0.1. Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3859324156
 
 ## Como usar
 

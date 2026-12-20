@@ -11,7 +11,7 @@ using Unity.Transforms;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-// Chest Mover 1.0.0 - works with Core Keeper 1.3.1.
+// Chest Mover 1.0.1 - works with Core Keeper 1.3.1.
 // Move everything from one chest to another without emptying it by hand: point at the chest the items leave
 // ("out", orange arrow up), press the key; point at the chest they go to ("in", green arrow down), press it again.
 //
@@ -45,7 +45,7 @@ public class ChestMoverMod : IMod
 {
     // Also the config folder name: <game config>/mods/ChestMover/.
     public const string MOD_NAME = "ChestMover";
-    public const string MOD_VERSION = "1.0.0";
+    public const string MOD_VERSION = "1.0.1";
 
     private const double ConfigRefreshInterval = 5.0;
 
@@ -601,7 +601,10 @@ public static class ChestMover
         float playerSq = NearPlayerRadius * NearPlayerRadius;
         foreach (KeyValuePair<Entity, EntityMonoBehaviour> pair in Manager.memory.entityMonoLookUp)
         {
-            if (!(pair.Value is Chest chest) || chest == null || !chest.gameObject.activeInHierarchy || !chest.entityExist)
+            // Table (pedestals, mannequins, aquariums, display tables...) is a Chest in the game's code, but it shows
+            // a few items and is not storage: moving a whole chest into it would drop one item and stop.
+            if (!(pair.Value is Chest chest) || chest is Table || chest == null || !chest.gameObject.activeInHierarchy ||
+                !chest.entityExist)
             {
                 continue;
             }

@@ -1,7 +1,7 @@
 {
     "guid": "b7e41c2d9a6f4f0e8c35d1a29e7f6b54",
     "name": "ChestMover",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "displayName": "Chest Mover",
     "skipSafetyChecks": false,
     "disableScripts": false,
