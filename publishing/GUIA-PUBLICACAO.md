@@ -1,7 +1,7 @@
 # Publicando o Chest Mover
 
 Primeira publicação: versão 1.0.0, jogo 1.3.1. Código-fonte: https://github.com/victor47n/core-keeper-chest-mover
-Steam Workshop: público (item 3859324156), versão 1.0.1. mod.io: ainda não criado (veja a seção mod.io).
+Steam Workshop: público (item 3859324156), versão 1.0.1. mod.io: público, https://mod.io/g/corekeeper/m/chest-mover (ID 6607752), versão 1.0.1.
 
 ## 0. Antes de tudo: testar no jogo
 Testado em 19/12/2026 no jogo 1.3.1 (solo, modo host e menu de opções). Repita depois de cada mudança no código.
@@ -62,8 +62,9 @@ Ao mudar a descrição em inglês, atualize também o `description-pt-BR.txt` (e
 ---
 
 ## mod.io
-Endereço: https://mod.io/g/corekeeper/m/add. O formulário não aceitou preenchimento por automação (os campos de texto
-voltam vazios ao clicar em "Create Mod"): preencha à mão, colando os textos abaixo.
+Endereço: https://mod.io/g/corekeeper/m/add. Os campos de texto do formulário só registram o que foi digitado depois de uma
+tecla real (por exemplo `End`); por automação, o campo "Mod name" não foi aceito. O mod foi criado à mão, colando os textos abaixo.
+Atualização de versão: Admin > Files do mod (https://mod.io/g/corekeeper/m/chest-mover/admin/settings).
 
 ### Passo 1: Mod profile
 | Campo | Valor |
@@ -74,7 +75,7 @@ voltam vazios ao clicar em "Create Mod"): preencha à mão, colando os textos ab
 | Profile URL | `https://mod.io/g/corekeeper/m/chest-mover` |
 | Game Version | **1.3.1** |
 | Type | **Quality of Life** |
-| Application Type | **Client** (só quem marca os baús precisa do mod) |
+| Application Type | **Client** apenas, sem Server (só quem marca os baús precisa do mod) |
 | Access Type | **Script** (não use "Elevated Access") |
 | Mod visibility | **Public** |
 
