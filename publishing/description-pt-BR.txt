@@ -1,4 +1,4 @@
-Passe tudo de um baú para outro de uma vez. Marque o baú de onde os itens saem, marque o baú para onde vão, e os itens passam. Serve para mudar um baú de lugar ou reorganizar a base, sem esvaziar nada na mão.
+Transfira tudo de um baú para outro de uma vez: mova todos os itens, esvazie um baú dentro de outro. Marque o baú de onde os itens saem, marque o baú para onde vão, e os itens passam. Serve para mudar o conteúdo de um baú de lugar ou reorganizar a base, sem esvaziar nada na mão.
 
 [h2]O que o mod faz[/h2]
 [list]
