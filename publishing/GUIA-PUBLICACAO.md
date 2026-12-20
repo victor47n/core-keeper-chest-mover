@@ -1,7 +1,7 @@
 # Publicando o Chest Mover
 
 Primeira publicação: versão 1.0.0, jogo 1.3.1. Código-fonte: https://github.com/victor47n/core-keeper-chest-mover
-Só Steam Workshop por enquanto, com visibilidade **Friends Only** (só amigos). mod.io: não publicado.
+Steam Workshop: público (item 3859324156), versão 1.0.1. mod.io: ainda não criado (veja a seção mod.io).
 
 ## 0. Antes de tudo: testar no jogo
 Testado em 19/12/2026 no jogo 1.3.1 (solo, modo host e menu de opções). Repita depois de cada mudança no código.
@@ -58,6 +58,42 @@ Confira em `https://steamcommunity.com/sharedfiles/filedetails/changelog/<FileId
 dotnet run --project tools/SteamWorkshopTranslate -- <FileId> brazilian "Chest Mover - Passe os itens de um baú para outro" core-keeper-chest-mover/publishing/description-pt-BR.txt
 ```
 Ao mudar a descrição em inglês, atualize também o `description-pt-BR.txt` (em português natural, não tradução literal) e rode o comando de novo.
+
+---
+
+## mod.io
+Endereço: https://mod.io/g/corekeeper/m/add. O formulário não aceitou preenchimento por automação (os campos de texto
+voltam vazios ao clicar em "Create Mod"): preencha à mão, colando os textos abaixo.
+
+### Passo 1: Mod profile
+| Campo | Valor |
+|---|---|
+| Mod name | `Chest Mover` |
+| Mod listing image | `publishing/cover.jpg` (corte 16:9 sem cortar nada) |
+| Homepage | `https://github.com/victor47n/core-keeper-chest-mover` |
+| Profile URL | `https://mod.io/g/corekeeper/m/chest-mover` |
+| Game Version | **1.3.1** |
+| Type | **Quality of Life** |
+| Application Type | **Client** (só quem marca os baús precisa do mod) |
+| Access Type | **Script** (não use "Elevated Access") |
+| Mod visibility | **Public** |
+
+**Summary** (máximo 250 caracteres, cole como está):
+
+```
+Transfer everything from one chest to another in one go. Mark the chest the items leave, mark the chest they go to, and every item moves. No mouse needed, nothing is dropped, and far-apart chests work solo or as host.
+```
+
+**Description:** no editor, clique no botão `<>` (Source code) e cole o HTML do arquivo
+`publishing/description-modio.html`. Ele traz os títulos (Features, How to use, Who needs the mod, Configuration,
+Compatibility, Source code) já formatados.
+
+### Passo 4: Upload file(s)
+| Campo | Valor |
+|---|---|
+| Arquivo | `dist/ChestMover-1.0.1.zip`, gerado por `.\tools\build-modio-zip.ps1` (o `ModManifest.json` fica na raiz do zip) |
+| Version | `1.0.1` |
+| Changelog | o conteúdo de `publishing/change-note.txt` |
 
 ---
 
